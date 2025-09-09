@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>templates_band</title>
+    <link rel="stylesheet" href="templates_band.css">
+    <link rel="stylesheet" href="res_templates_band.css">
+    <script src="templates_band.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Karma:wght@300;400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Start Menubar -->
+    <nav>
+        <div class="menubar">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#BAND">BAND</a></li>
+                <li><a href="#TOUR">TOUR</a></li>
+                <li><a href="#CONTACT">CONTACT</a></li>
+                <li class="dropdows"><a href="#">MORE<i class="material-icons" style="font-size: 14px;">&#xe5c5;</i></a>
+                    <!-- dropdows Menu -->
+                    <div class="menu_dropdows">
+                        <a href="#">Merchandise</a>
+                        <a href="#">Extras</a>
+                        <a href="#">Media</a>
+                    </div>
+
+                </li>
+                <!-- dropdows Menu -->
+            </ul>
+        </div>
+        <!-- btn Search and Hamerger Menu -->
+        <div class="search">
+            <i class="material-icons" style="color: #fff; padding: 12px 24px ;">&#xe8b6;</i>
+        </div>
+        <div class="ham_menu">
+            <a href="javascript:void(0)" style="color: #fff;" onclick="Showmenu()"><i class="material-icons"
+                    style="padding: 12px 24px ;">&#xe5d2;</i></a>
+        </div>
+    </nav>
+    <!-- Hamberger Menu in screen mobile -->
+    <div class="showmenu" id="showMenu">
+        <a href="#BAND" onclick="document.getElementById('showMenu').style.display = 'none'">BAND</a>
+        <a href="#TOUR" onclick="document.getElementById('showMenu').style.display = 'none'">TOUR</a>
+        <a href="#CONTACT" onclick="document.getElementById('showMenu').style.display = 'none'">CONTACT</a>
+        <a href="#" onclick="document.getElementById('showMenu').style.display = 'none'">MERCH</a>
+    </div>
+    <!-- End Menubar -->
+    <!-- Start model -->
+    <div class="container_Model" id="Model" onclick="document.getElementById('Model').style.display = 'none'">
+        <div class="container_content_model">
+            <header>
+                <h2><i class="material-icons" style="margin-right: 1rem;">&#xe859;</i>Tickets</h2>
+                <span onclick="document.getElementById('Model').style.display = 'none'"><i
+                        class="material-icons">&#xe5cd;</i></span>
+            </header>
+            <div class="container_text_modle">
+                <p><label for="How"><i class="material-icons" style="font-size: 14px;">&#xe8cc;</i>Tickets, $15 per
+                        person</label></p>
+                <input type="text" placeholder="How many?" name="How">
+                <p><label for="Enter"><i class="material-icons" style="font-size: 14px;">&#xe853;</i>Send To</label></p>
+                <input type="text" placeholder="Enter email" name="Enter">
+                <button>PAY<i class="material-icons" style="font-size: 14px;">&#xe5ca;</i></button>
+                <div class="container_close_help">
+                    <button>Close<i class="material-icons" style="font-size: 14px;">&#xe5cd;</i></button>
+                    <p>Need <a href="#">help?</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End model -->
+
+    <!-- Container main -->
+    <div class="container_main">
+        <!-- Start slideShow -->
+        <div class="container_slide">
+            <img src="https://media.istockphoto.com/id/1913125761/photo/silhouettes-of-people-dancing-and-rising-hands-at-open-air-summer-festival.webp?a=1&b=1&s=612x612&w=0&k=20&c=lB_auTjDG9fWg6pnCLk4xB5ctpLBQ1qxRc6JtO5yA5U="
+                alt="">
+            <div class="slide_text">
+                <h3>Los Angeles</h3>
+                <p><b>We had the best time playing at Venice Beach!</b></p>
+            </div>
+        </div>
+        <div class="container_slide">
+            <img src="https://images.unsplash.com/photo-1523198421516-973dc001a953?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNvbnNlcnR8ZW58MHx8MHx8fDA%3D"
+                alt="">
+            <div class="slide_text">
+                <h3>New York</h3>
+                <p><b>The atmosphere in New York is lorem ipsum.</b></p>
+            </div>
+        </div>
+        <div class="container_slide">
+            <img src="https://media.istockphoto.com/id/2152066798/photo/happy-young-woman-enjoys-summer-music-festival-raises-peace-sign-with-sunlit-crowd-and-stage.webp?a=1&b=1&s=612x612&w=0&k=20&c=LFst42chdW0CkM_EL_B2eHkODKNpTboxFu0TtSgDTs0="
+                alt="">
+            <div class="slide_text">
+                <h3>Chicago</h3>
+                <p><b>Thank you, Chicago - A night we won't forget.</b></p>
+            </div>
+        </div>
+        <!-- End slideShow -->
+        <!-- Start Band -->
+        <div class="container_content" id="BAND">
+            <h2>THE BAND</h2>
+            <p style="text-align: center; opacity: 0.60;"><i>We love music</i></p>
+            <p>We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur
+                adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+            <div class="container_img">
+                <div class="band_img">
+                    <p>Name</p>
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="">
+                </div>
+                <div class="band_img">
+                    <p>Name</p>
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="">
+                </div>
+                <div class="band_img">
+                    <p>Name</p>
+                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- End Band -->
+        <!-- Start Tour -->
+        <div class="conainer_tour">
+            <div class="container_content" id="TOUR">
+                <h2>TOUR DATES</h2>
+                <p style="text-align: center; opacity: 0.60;"><i>Remember to book your tickets!</i></p>
+                <br>
+                <ul>
+                    <li>September <span>Sold out</span></li>
+                    <li>October <span>Sold out</span></li>
+                    <li>November3 <span
+                            style="margin-right: 1rem; padding: 0 0.5rem; border-radius: 100%; background-color: #000; color: #fff;">3</span>
+                    </li>
+                </ul>
+
+                <div class="container_ticket">
+                    <div class="container_buy">
+                        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="" style="width: 100%;">
+                        <div class="text_buy">
+                            <p><b>New York</b></p>
+                            <p style="opacity: 0.60;">Fri 27 Nov 2016</p>
+                            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                            <button onclick="document.getElementById('Model').style.display ='block'">Buy
+                                Tickets</button>
+                        </div>
+                    </div>
+                    <div class="container_buy">
+                        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="" style="width: 100%;">
+                        <div class="text_buy">
+                            <p><b>Paris</b></p>
+                            <p style="opacity: 0.60;">Sat 28 Nov 2016</p>
+                            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                            <button onclick="document.getElementById('Model').style.display ='block'">Buy
+                                Tickets</button>
+                        </div>
+                    </div>
+                    <div class="container_buy">
+                        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="" style="width: 100%;">
+                        <div class="text_buy">
+                            <p><b>San Francisco</b></p>
+                            <p style="opacity: 0.60;">Sun 29 Nov 2016</p>
+                            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+                            <button onclick="document.getElementById('Model').style.display ='block'">Buy
+                                Tickets</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Tour -->
+        <!-- Start contact -->
+        <div class="container_content" id="CONTACT">
+            <h2>CONTACT</h2>
+            <p style="text-align: center; opacity: 0.60;"><i>Fan? Drop a note!</i></p>
+            <div class="container_contact">
+                <div class="container_icon" style="margin-bottom: 1rem;">
+                    <i class="material-icons">&#xe568;</i> Chicago, US <br>
+                    <i class="material-icons">&#xe0b0;</i> Phone: +00 151515 <br>
+                    <i class="material-icons">&#xe0be;</i> Email: mail@mail.com
+                </div>
+                <form action=" " target="_blank">
+                    <div class="container_half">
+                        <div class="half" style="margin-right: 1rem;">
+                            <input type="text" placeholder="Name" required name="Name" style="width: 100%;">
+                        </div>
+                        <div class="half">
+                            <input type="text" placeholder="Email" required name="Email" style="width: 100%;">
+                        </div>
+                    </div>
+                    <input type="text" placeholder="Message" required name="Message"
+                        style="display: block; width: 100%;">
+                    <button type="submit">SEND</button>
+                </form>
+            </div>
+        </div>
+        <!-- Start contact -->
+        <div>
+            <img src="https://www.w3schools.com/w3images/map.jpg" alt="" width="100%">
+        </div>
+    </div>
+    <!-- Start footer -->
+    <footer>
+        <div class="icon_footer">
+            <i class="material-icons">&#xe851;</i>
+            <i class="material-icons">&#xe147;</i>
+            <i class="material-icons">&#xe046;</i>
+            <i class="material-icons">&#xe87a;</i>
+            <i class="material-icons">&#xe39d;</i>
+            <i class="material-icons">&#xe859;</i>
+        </div>
+        <p>Powered by <a href="https://www.w3schools.com/">w3.css</a></p>
+    </footer>
+    <!-- End footer -->
+
+</body>
+
+</html>

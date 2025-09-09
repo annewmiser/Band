@@ -1,0 +1,64 @@
+@media only screen and (min-width: 600px) {
+    .ham_menu {
+        display: none;
+    }
+
+    .search {
+        display: block !important;
+    }
+
+    .menubar ul li:not(:first-child) {
+        display: block;
+    }
+
+    .showmenu {
+        display: none !important;
+    }
+
+    .slide_text {
+        display: block !important;
+    }
+
+    .container_img {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .container_ticket {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .container_content_model {
+        width: 500px !important;
+        margin: 0 auto;
+    }
+
+    .container_contact {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .container_half {
+        display: flex;
+    }
+}
+
+@media only screen and (min-width: 769px) {
+    .container_content_model {
+        width: 600px !important;
+    }
+
+    .container_Model {
+        padding-top: 100px;
+    }
+
+
+}
+
+@media only screen and (min-width: 993px) {
+    .container_content_model {
+        width: 900px !important;
+
+    }
+}
